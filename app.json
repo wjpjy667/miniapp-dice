@@ -1,0 +1,13 @@
+{
+  "pages": [
+    "pages/index/index"
+  ],
+  "window": {
+    "backgroundTextStyle": "dark",
+    "navigationBarBackgroundColor": "#1a1a2e",
+    "navigationBarTitleText": "掷骰子",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#16213e"
+  },
+  "sitemapLocation": "sitemap.json"
+}

@@ -1,0 +1,22 @@
+<view class="container">
+  <view class="title">掷个骰子</view>
+
+  <view class="dice-area">
+    <view class="dice {{rolling ? 'rolling' : ''}}" style="transform: rotate({{rotate}}deg);">
+      <view class="face front {{dots[num] === 1 || dots[num] === 3 || dots[num] === 5 ? 'show' : ''}}">{{num}}</view>
+    </view>
+  </view>
+
+  <view class="history">
+    <text class="history-title">历史</text>
+    <view class="history-list">
+      <block wx:for="{{history}}" wx:key="index">
+        <view class="history-item">🎲 {{item}}</view>
+      </block>
+    </view>
+  </view>
+
+  <button class="roll-btn" bindtap="rollDice" disabled="{{rolling}}">
+    {{rolling ? '...' : '掷'}}
+  </button>
+</view>
